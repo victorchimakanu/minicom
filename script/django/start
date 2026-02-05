@@ -1,0 +1,19 @@
+#!/bin/bash
+
+set -e  # Exit on any error
+
+echo "Starting Django minicom app..."
+
+# Check if virtual environment exists
+if [ ! -d "django/venv" ]; then
+    echo "Error: Virtual environment not found. Please run script/django/setup first."
+    exit 1
+fi
+
+# Activate virtual environment
+source django/venv/bin/activate
+
+# Start Django ASGI development server via Daphne on port 3001
+echo "Starting Django ASGI server (Daphne) on port 3001..."
+cd django
+daphne -p 3001 minicom.asgi:application

@@ -1,0 +1,18 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { LandingPage } from "@/pages/LandingPage";
+import { CustomerPage } from "@/pages/CustomerPage";
+import { AdminPage } from "@/pages/AdminPage";
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/customer" element={<CustomerPage />} />
+        <Route path="/admin" element={<AdminPage />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;

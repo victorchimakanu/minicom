@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous" />
+
+  <script src="https://code.jquery.com/jquery-3.4.1.min.js"
+    integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+    integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous">
+    </script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+    integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous">
+    </script>
+
+  <link rel="stylesheet" href="customer.css" />
+  <script src="../shared/dot-grid.js"></script>
+  <script src="./customer.js?v=3"></script>
+
+  <script type="text/javascript">
+    new Minicom();
+  </script>
+
+  <title>Customer Website</title>
+</head>
+
+<body>
+  <canvas id="dot-grid-canvas"></canvas>
+
+  <div class="navbar navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a href="homepage.html" class="back-arrow" title="Back to Home">&larr;</a>
+      <span class="navbar-brand"><span class="brand-accent" style="color: #0CF2A0 !important;">Minicom</span> Chat</span>
+    </div>
+    <form class="form-inline">
+      <div class="form-group mx-sm-3 mb-2">
+        <label for="user-email" class="sr-only">Email</label>
+        <input type="email" id="user-email" class="form-control" placeholder="Email" />
+      </div>
+      <button id="sign-in" type="submit" class="btn btn-outline-light mb-2">
+        Sign Up
+      </button>
+    </form>
+  </div>
+
+  <div class="container" id="main-content">
+
+
+    <h1 id="welcome">Welcome!</h1>
+
+    <!-- Chat embedded inline, hidden until login -->
+    <div id="chatbox" class="chatbox">
+      <div class="chatbox-header">
+        Chat with Support
+      </div>
+      <div id="chat-messages" class="chatbox-messages"></div>
+      <div class="chatbox-input">
+        <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off" />
+        <button id="chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    initDotGrid('dot-grid-canvas');
+  </script>
+</body>
+
+</html>
